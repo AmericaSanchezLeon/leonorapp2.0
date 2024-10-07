@@ -1,0 +1,27 @@
+[
+    {
+      "en-id": "Cocina",
+      "es-id": "Kitchen",
+      "color": "#A61B34", 
+      "img": " "
+    },
+    {
+      "en-id": "Comedor",
+      "es-id": "Dinning room",
+      "color": "##D92E1E",
+      "img": ""
+    },
+    {
+      "en-id": "Biblioteca",
+      "es-id": "Library",
+      "color": "#03738C",
+      "img": ""
+    },
+    {
+        "en-id": "proyecto",
+        "es-id": "project",
+        "color": "#0000FF",
+        "img": " "
+      }
+  ]
+  

@@ -1,0 +1,10 @@
+//Variables
+$color-comedor:#D92E1E;
+
+
+//Styles
+.comedor{
+   &__container{
+   background-color: $color-comedor;
+}
+}

@@ -1,0 +1,10 @@
+//Variables
+$color-cocina:#A61B34;
+
+
+//Styles
+.cocina{
+   &__container{
+   background-color: $color-cocina;
+}
+}

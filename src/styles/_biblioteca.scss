@@ -1,0 +1,9 @@
+//Variables
+$color-biblioteca:#03738C;
+
+//Styles
+.biblioteca{
+   &__container{
+   background-color: $color-biblioteca;
+}
+}

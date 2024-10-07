@@ -1,0 +1,32 @@
+//Variables
+$gris-Leonora: #343131;
+$bg:#f0f0f0;
+
+
+//Styles
+.navbar {
+  background-color: $bg;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+
+    li {
+      margin-left: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      color: $gris-Leonora;
+      &:hover {
+        color: red;
+        }
+    }
+  }
+}
