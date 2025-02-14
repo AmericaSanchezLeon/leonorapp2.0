@@ -1,12 +1,4 @@
-@import 'cocina';
-@import 'comedor';
-@import 'lobby';
-@import 'biblioteca';
-@import 'proyecto';
-@import 'navbar';
-
-//Variables
-$gris-Leonora: #343131;
-$bg:#f0f0f0;
-$color-lobby:#D98218;
-$color-comedor:#D92E1E;
+@use 'colors';
+@use 'mascota';
+@use 'buttons';
+@use 'navbar';
