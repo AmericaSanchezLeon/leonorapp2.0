@@ -6,7 +6,7 @@ export default function Comedor() {
     <>
           <div className='comedor__container'>
 
-      <h1>Comedor</h1>
+      <h1 className="room__title">Comedor</h1>
 
     </div>
     </>

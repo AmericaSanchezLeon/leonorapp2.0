@@ -2,3 +2,11 @@
 @use 'mascota';
 @use 'buttons';
 @use 'navbar';
+@use 'fonts';
+
+
+:root{
+    --spacer-sm: .5rem;
+    --spacer-md: 1rem;
+    --spacer-lg: 2rem;
+}

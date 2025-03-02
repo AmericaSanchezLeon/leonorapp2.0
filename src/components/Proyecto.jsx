@@ -4,7 +4,7 @@ export default function Proyecto() {
     return (
     <>
 
-<h1>Proyecto</h1>
+<h1 className="room__title">Proyecto</h1>
     </>
 
   );
