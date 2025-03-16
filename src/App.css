@@ -1,1 +1,6 @@
 @import 'styles/Main.scss';
+
+
+body{
+    margin: 0 !important;
+  }

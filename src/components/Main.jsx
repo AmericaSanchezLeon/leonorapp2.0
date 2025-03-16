@@ -10,6 +10,10 @@ export default function Main() {
        <>
        <Home/>
        <Room/>
+       <br/><br/>
+       <span className="text-cocina bg-biblioteca">Cocina</span>
+       <br/>
+       <br/>
        </>
     )
 }

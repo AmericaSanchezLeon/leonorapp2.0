@@ -1,9 +1,17 @@
 section.nav-bar {
     background-color: $neutral-dark;
-    font-family: "cinema sunday";
-    padding: 1rem;
-    font-weight: 200;
-    font-size: x-large;
+    color: $neutral-lighter;
+    display: flex;
+    justify-content: space-between;
+    padding: $spacer-xs;
+    p{
+      font-family: $font-family-titles;
+      font-weight: $font-weight-light;
+    }
+    .icon{
+      color: $neutral-lighter;
+    }
+    
   }
   section.home {}
   
@@ -16,5 +24,19 @@ section.nav-bar {
     bottom: 0;
     display: flex;
     justify-content: space-around;
+      button{
+        background-color: transparent;
+        color: $neutral-dark;
+        border: 0;
+      }
+
   
+  }
+
+
+  .room--card-light{
+
+  }
+  .room--card-dark{
+
   }

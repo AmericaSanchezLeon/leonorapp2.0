@@ -1,3 +1,7 @@
-$spacer-sm: 1rem;
-$spacer-md: 2.5rem;
-$spacer-lg: 5rem;
+
+
+
+$spacer-xs: 0.5rem;
+$spacer-sm: 05;
+$spacer-md: $spacer-sm * 2.5;
+$spacer-lg: $spacer-sm * 5;
