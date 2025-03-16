@@ -1,0 +1,20 @@
+section.nav-bar {
+    background-color: $neutral-dark;
+    font-family: "cinema sunday";
+    padding: 1rem;
+    font-weight: 200;
+    font-size: x-large;
+  }
+  section.home {}
+  
+  section.room {}
+  
+  section.bottom-bar {
+    background-color: $neutral-lighter;
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    justify-content: space-around;
+  
+  }

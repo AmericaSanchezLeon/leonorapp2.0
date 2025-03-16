@@ -1,7 +1,60 @@
-$color--cocina:#035F4F;
-$color--biblioteca:#03667C;
-$color--comedor:#C42718;
-$color--lobby:#B56503;
+//Section colors
+$room-cocina-default:#035F4F;
+$room-biblioteca-default:#03667C;
+$room-comedor-default:#C42718;
+$room-home-default:#B56503;
+$room-about-default :#A61B37;
 
-$color--dark:#343131;
-$color--light:#FAF9F7;
+//Neutral colors
+$neutral-dark:#343131;
+$neutral-lighter:#FAF9F7;
+$neutral-light: #DED9CC;
+
+//Gradient colors
+$color-cocina-dark:#01493D;
+$color-cocina-light: #34A853;
+$color-biblioteca-dark:#104C8B;
+$color-biblioteca-light: #09748D;
+$color-home-dark:#D88428;
+$color-home-light:#D8B928;
+$color-about-dark: #01493D;
+$color-about-light: #34A853;
+$color-comedor-dark:#D83327;
+$color-comedor-light:#D96D27;
+
+//Gradient settings
+.gradient-cocina{
+    background-image:
+    linear-gradient(
+      to right,
+      $color-cocina-dark,
+      $color-cocina-light
+    );
+}
+
+.gradient-biblioteca{
+  background-image:
+  linear-gradient(
+    to right,
+    $color-biblioteca-dark,
+    $color-biblioteca-light
+  );
+}
+
+.gradient-about{
+  background-image:
+  linear-gradient(
+    to right,
+    $color-about-dark,
+    $color-about-light
+  );
+}
+
+.gradient-comedor{
+  background-image:
+  linear-gradient(
+    to right,
+    $color-comedor-dark,
+    $color-comedor-light
+  );
+}

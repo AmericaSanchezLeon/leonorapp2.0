@@ -1,31 +1,19 @@
-import { useState, hooks } from 'react'
-import { BrowserRouter, Routes, Route, Link } from 'react-router-dom';
+import { useState } from 'react';
+import BottomBar from './components/BottomBar.jsx';
+import TopBar from './components/TopBar.jsx';
+import Main from './components/Main.jsx';
 
-import './App.css'
-import Lobby from './components/Lobby'
-import Cocina from './components/Cocina'
-import Comedor from './components/Comedor'
-import Biblioteca from './components/Biblioteca'
-import Proyecto from './components/Proyecto'
-import Navbar from './components/Navbar';
-
+import './App.css';
 
 function App() {
 
   return (
-    <>      
-    <BrowserRouter>
-      <Routes>
-        <Route path="/cocina" element={<Cocina />} />
-        <Route path="/comedor" element={<Comedor />} />
-        <Route path="/" element={<Lobby />} />
-        <Route path="/biblioteca" element={<Biblioteca />} />
-        <Route path="/proyecto" element={<Proyecto />} />
-      </Routes>
-      <Navbar />
-    </BrowserRouter>
+    <>
+      <TopBar />
+      <Main />
+      <BottomBar />
     </>
-  )
+  );
 }
 
-export default App
+export default App;

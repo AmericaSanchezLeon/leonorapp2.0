@@ -1,12 +1,12 @@
-@use 'colors';
-@use 'mascota';
-@use 'buttons';
-@use 'navbar';
-@use 'fonts';
+//variables
+@import 'colors';
+@import 'fonts';
+@import 'spacers';
+@import 'borders';
 
+//components
+@import 'buttons';
+@import 'components';
 
-:root{
-    --spacer-sm: .5rem;
-    --spacer-md: 1rem;
-    --spacer-lg: 2rem;
-}
+//theme color
+@import 'theme';

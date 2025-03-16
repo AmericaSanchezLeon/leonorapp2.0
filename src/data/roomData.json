@@ -1,27 +1,37 @@
 [
-    {
-      "en-id": "Cocina",
-      "es-id": "Kitchen",
-      "color": "#A61B34", 
-      "img": " "
+  {
+    "es-id": "Cocina",
+    "en-id": "Kitchen",
+    "icon": "Coffee",
+    "color": "cocina",
+    "id": "cocina"
+  },
+  {
+    "es-id": "Comedor",
+    "en-id": "Dinning room",
+    "icon": "TableRestaurantOutlined",
+    "color": "comedor",
+    "id": "comedor"
+  },
+  {
+    "es-id": "Inicio",
+    "en-id": "Home",
+    "icon": "HomeOutlined",
+    "color": "home",
+    "id": "home"
+  },
+  {
+      "es-id": "Biblioteca",
+      "en-id": "Library",
+      "icon": "BookOutlined",
+      "color": "biblioteca",
+      "id": "biblioteca"
     },
     {
-      "en-id": "Comedor",
-      "es-id": "Dinning room",
-      "color": "##D92E1E",
-      "img": ""
-    },
-    {
-      "en-id": "Biblioteca",
-      "es-id": "Library",
-      "color": "#03738C",
-      "img": ""
-    },
-    {
-        "en-id": "proyecto",
-        "es-id": "project",
-        "color": "#0000FF",
-        "img": " "
-      }
-  ]
-  
+      "es-id": "Sobre el proyecto",
+      "en-id": "About",
+      "icon": "InfoOutlined",
+      "color": "about",
+      "id": "about"
+    }
+]
