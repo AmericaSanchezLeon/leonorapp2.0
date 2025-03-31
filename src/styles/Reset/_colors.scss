@@ -5,14 +5,22 @@ $room-comedor-default:#C42718;
 $room-home-default:#B56503;
 $room-about-default :#A61B37;
 
+// $colors:(
+//   "cocina":$room-cocina-default,
+//   "biblioteca":$room-biblioteca-default,
+//   "comedor":$room-comedor-default,
+//   "home":$room-home-default,
+//   "about":$room-about-default
+// );
 
-$colors:(
-  "cocina":$room-cocina-default,
-  "biblioteca":$room-biblioteca-default,
-  "comedor":$room-comedor-default,
-  "home":$room-home-default,
-  "about":$room-about-default
-);
+// @mixin room-color($name) {
+//   @each $key, $val in $colors {
+//     @if $key == $name {
+//       color: $val;
+//     }
+//   }
+// }
+
 
 // @each $key, $val in $colors{
 // .text-#{key}{

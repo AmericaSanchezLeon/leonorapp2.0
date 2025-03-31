@@ -22,22 +22,6 @@
     url(https://example.com/MaterialIcons-Regular.ttf) format('truetype');
 }
 
-//family
-$font-family-titles:  'Cinema Sunday';
-$font-family-header:  'DM Serif Display', serif;
-$font-family-body: 'DM Sans ', sans-serif;
-
-//weight
-$font-weight-light: 200;
-$font-weight-regular: 300;
-$font-weight-medium: 500;
-$font-weight-bold: 700;
-
-//sizes
-$font-base-size: 1rem;
-$font-size-large: $font-base-size * 3;
-
-
 
 h1.room__title {
     font-family: $font-family-titles;

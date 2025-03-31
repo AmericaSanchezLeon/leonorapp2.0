@@ -1,9 +1,11 @@
 import * as React from 'react';
 
-export default function Home() {
+export default function HomeButton() {
     return (
         <>
-            This is the Home
+        
         </>
     )
 }
+
+        

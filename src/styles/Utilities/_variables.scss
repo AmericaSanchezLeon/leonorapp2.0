@@ -1,0 +1,25 @@
+//family
+$font-family-titles:  'Cinema Sunday';
+$font-family-header:  'DM Serif Display', serif;
+$font-family-body: 'DM Sans ', sans-serif;
+
+//weight
+$font-weight-light: 200;
+$font-weight-regular: 300;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+//sizes
+$font-base-size: 1rem;
+$font-size-large: $font-base-size * 3;
+
+
+//Borders
+$border-10: 10px;
+
+
+//Spacers
+$spacer-xs: 0.5rem;
+$spacer-sm: 05;
+$spacer-md: $spacer-sm * 2.5;
+$spacer-lg: $spacer-sm * 5;

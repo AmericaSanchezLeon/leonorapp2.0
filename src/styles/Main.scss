@@ -1,18 +1,14 @@
-//variables
-@import 'colors';
-@import 'fonts';
-@import 'spacers';
-@import 'borders';
+//Utilities
+@import 'Utilities/mixins';
+@import 'Utilities/variables';
+
+//Reset
+@import 'Reset/colors';
+@import 'Reset/typography';
+@import 'Reset/theme';
 
 //components
-@import 'buttons';
-@import 'components';
-
-//theme color
-@import 'theme';
-
-
-//mixins
-@import 'mixins'
+@import 'Components/buttons';
+@import 'Components/components';
 
 
