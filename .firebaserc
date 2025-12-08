@@ -1,0 +1,22 @@
+{
+  "projects": {
+    "default": "monospace-1"
+  },
+  "targets": {
+    "america": {
+      "hosting": {
+        "leonorapp-uam": [
+          "leonorapp-uam"
+        ]
+      }
+    },
+    "leonorapp-uam": {
+      "hosting": {
+        "leonorapp-uam": [
+          "default"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
