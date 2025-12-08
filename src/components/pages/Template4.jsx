@@ -1,11 +1,13 @@
+
 import * as React from 'react';
 
-export default function HomeButton() {
+
+export default function Template4() {
+
     return (
         <>
-        
+This is the template for
         </>
     )
-}
 
-        
+}

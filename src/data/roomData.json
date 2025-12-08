@@ -4,28 +4,32 @@
     "en-id": "Kitchen",
     "icon": "Coffee",
     "color": "cocina",
-    "id": "cocina"
+    "id": "cocina",
+    "mascot": "mascotas_monseur"
   },
   {
     "es-id": "Comedor",
     "en-id": "Dinning room",
     "icon": "TableRestaurantOutlined",
     "color": "comedor",
-    "id": "comedor"
+    "id": "comedor",
+    "mascot": "mascotas_ramona"
   },
   {
     "es-id": "Inicio",
     "en-id": "Home",
     "icon": "HomeOutlined",
     "color": "home",
-    "id": "home"
+    "id": "home",
+    "mascot": "mascotas_yeti"
   },
   {
       "es-id": "Biblioteca",
       "en-id": "Library",
       "icon": "BookOutlined",
       "color": "biblioteca",
-      "id": "biblioteca"
+      "id": "biblioteca",
+      "mascot": "mascotas_minotaura"
     },
     {
       "es-id": "Sobre el proyecto",
