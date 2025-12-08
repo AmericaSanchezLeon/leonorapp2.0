@@ -7,6 +7,7 @@ export default function Template7() {
     return (
         <>
 This is the template for
+something else
         </>
     )
 

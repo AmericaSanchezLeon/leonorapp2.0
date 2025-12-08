@@ -1,18 +1,17 @@
-.home{
+.lobby {
     background-image: linear-gradient(to right, rgba(16, 76, 139, 0.8), rgba(9, 116, 141, 0.8)), url('../assets/img/room-bg/bg_biblioteca.svg');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     height: 90vh;
 
-&__wrapper{
-    width: 80vw;
-    margin: auto;
+    &__wrapper {
+        width: 80vw;
+        margin: auto;
+    }
 
-}
-    h1{
+    &__title {
         color: $bg-light;
         text-align: center;
-    
     }
 }

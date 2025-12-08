@@ -7,6 +7,8 @@ export default function Template4() {
     return (
         <>
 This is the template for
+recetario home
+
         </>
     )
 

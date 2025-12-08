@@ -1,11 +1,16 @@
-.bottom-bar{
- button   {
-    width: 20%;
-    padding: 1rem 0;
-    cursor: pointer;
-    &:hover{
-        background-color: $room-biblioteca-default;
-        color: $bg-light;
+.bottom-bar {
+    &__button {
+        width: 20%;
+        padding: 1rem 0;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $room-biblioteca-default;
+            color: $bg-light;
+        }
+
+        &--active {
+            // Active styles
+        }
     }
-}
 }

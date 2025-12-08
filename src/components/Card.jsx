@@ -22,11 +22,37 @@ const mascotMap = {
 export default function Card({ mascotName, roomId }) {
     const [textIndex, setTextIndex] = useState(0);
 
-    // Dynamically load texts based on roomId and mascotName
-    const allMascotTexts = mascotData[roomId]?.[mascotName];
-    const texts = allMascotTexts ? allMascotTexts.map(item => item.es) : ["No text available."];
+    let texts = [];
+    let adjustedRoomId = roomId;
 
-    // Get the correct image source from the map
+    if (roomId === 'home') {
+        adjustedRoomId = 'lobby';
+    }
+
+    const mascotKey = mascotName ? mascotName.replace('mascotas_', '') : '';
+
+    if (mascotData[adjustedRoomId]) {
+        if (Array.isArray(mascotData[adjustedRoomId])) {
+            texts = mascotData[adjustedRoomId].map(item => item.es);
+        } else if (typeof mascotData[adjustedRoomId] === 'object') {
+            let textData;
+            if (adjustedRoomId === 'biblioteca') {
+                textData = mascotData.biblioteca.hija_minotauro;
+            } else {
+                textData = mascotData[adjustedRoomId][mascotKey];
+            }
+
+            if (textData && Array.isArray(textData)) {
+                texts = textData.map(item => item.es);
+            }
+        }
+    }
+
+    // Fallback if no texts are found
+    if (texts.length === 0) {
+        texts = ["No text available."];
+    }
+
     const currentMascotImage = mascotMap[mascotName];
 
     const handleNextText = () => {
@@ -35,8 +61,7 @@ export default function Card({ mascotName, roomId }) {
 
     return (
         <div className="card">
-            {/* Left Side */}
-            <div className="card__left" onClick={handleNextText}>
+            <div className="card__left-side" onClick={handleNextText}>
                 <p className="card__text">
                     {texts[textIndex]}
                 </p>
@@ -53,13 +78,16 @@ export default function Card({ mascotName, roomId }) {
                 </div>
             </div>
 
-            {/* Right Side */}
-            <div className="card__right">
-                <img
-                    className="card__image"
-                    src={currentMascotImage} // Use the currentMascotImage
-                    alt="Illustration for the card"
-                />
+            <div className="card__right-side">
+                {currentMascotImage && (
+                    <div className="card__mascot-image-container">
+                        <img
+                            className="card__mascot-image"
+                            src={currentMascotImage}
+                            alt="Illustration for the card"
+                        />
+                    </div>
+                )}
             </div>
         </div>
     );

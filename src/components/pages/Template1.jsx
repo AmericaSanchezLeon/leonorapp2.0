@@ -1,14 +1,15 @@
-
 import * as React from 'react';
 
-
 export default function Template1() {
-
     return (
-        <>
-This is the template for
-estante y amigos 
-        </>
-    )
+        <div>
+            <h1>About template</h1>
+            Para sobre alquimia y las creadoras
+            imagen
+            texto 
+            links 
 
+
+        </div>
+    );
 }

@@ -1,72 +1,47 @@
-
 .card {
-  display: flex;
-  max-width: 896px;
-  margin: 2rem auto;
-  background-color: white;
-  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
-  border-radius: 0.5rem;
-  max-width: 90%;
-  max-height: 25vh;
-}
+    // Block styles
 
-.card__left {
-  width: 50%;
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  cursor: pointer;
-}
+    &__left-side {
+        // Element styles
+    }
 
-.card__heading {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #1f2937;
-  margin-bottom: 1rem;
-}
+    &__right-side {
+        // Element styles
+    }
 
-.card__text {
-  color: #4b5563;
-  margin-bottom: 1.5rem;
-}
+    &__text {
+        // Element styles
+    }
 
-.card__tap-indicator {
-  display: flex;
-  justify-content: center;
-  margin-top: 1rem;
-}
+    &__tap-indicator {
+        // Element styles
+    }
 
-.card__tap-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: #d1d5db;
-  margin: 0 4px;
-}
+    &__tap-dot {
+        // Element styles
 
-.card__tap-dot--active {
-  background-color: #4b5563;
-}
+        &--active {
+            // Modifier styles
+        }
+    }
 
-.card__tap-prompt {
-    text-align: center;
-    margin-top: 0.5rem;
-    font-size: 0.875rem;
-    color: #6b7280;
-}
+    &__tap-prompt {
+        // Element styles
+    }
 
+    &__image {
+        // Element styles
+    }
 
-.card__right {
-  width: 50%;
-}
+    &__mascot-image-container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+    }
 
-.card__image {
-  width: 80%;
-  height: -webkit-fill-available;
-   object-fit: cover;
-  border-top-right-radius: 0.5rem;
-  border-bottom-right-radius: 0.5rem;
-  object-position: top;
-  margin: auto;
+    &__mascot-image {
+        max-width: 100px;
+        border-radius: 50%;
+    }
 }

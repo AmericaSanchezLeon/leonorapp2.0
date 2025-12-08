@@ -1,15 +1,5 @@
 {
-    "interfaz": {
-      "guia": [
-        {
-          "personaje": "yeti",
-          "es": "Elige tu idioma.",
-          "en": "Choose your language."
-        }
-      ]
-    },
-    "instrucciones": {
-      "yeti": [
+    "lobby":  [
         {
           "es": "¡Hola! Mi nombre es Yeti. Aquí viví con Leonora. En una casa tan fría, su regazo era el mejor abrigo.",
           "en": "Hello! My name is Yeti. Here I lived with Leonora. In such a cold house, her lap was the best shelter."
@@ -19,33 +9,16 @@
           "en": "Leonora went out. While she returns, I will be your host in this house study."
         },
         {
-          "es": "Durante tu visita toca los elementos dorados para conocer más sobre la vida de Leonora.",
-          "en": "During your visit, touch the golden elements to learn more about Leonora's life."
-        },
-        {
-          "es": "En cada habitación, sincroniza un elemento para descubrir una historia oculta.",
-          "en": "In each room, sync an item to uncover a hidden story."
+          "es": "Mis amigos y yo aún recordamos cómo era la vida en esta casa.",
+          "en": "My friends and I still remember what life was like in this house."
         },
         {
           "es": "Si necesitas ayuda, estaré por aquí.",
           "en": "If you need help, I'll be around."
         }
       ]
-    },
-    "inicio": {
-      "yeti": [
-        {
-          "es": "Mis amigos y yo aún recordamos cómo era la vida en esta casa.",
-          "en": "My friends and I still remember what life was like in this house."
-        },
-        {
-          "es": "Toca una mano para entrar a una habitación y conocer nuestras historias.",
-          "en": "Touch a hand to enter a room and know our histories."
-        }
-      ]
-    },
-    "comedor": {
-      "ramona": [
+,
+    "comedor": [
         {
           "es": "¡Bienvenido! Me llamo Ramona. ¿Puedes creer que esta estufa pudo ser chatarra?",
           "en": "Welcome! My name is Ramona. Can you believe this stove could be junk?"
@@ -97,16 +70,8 @@
           "en": "I recommend that one day you visit them following the map."
         }
       ],
-      "comedor_mapa": [
-        {
-          "personaje": "ramona",
-          "es": "Te mostraré sitios que frecuentaba Leonora. Toca el mapa o el botón \"Descubrir\" para acompañarme.",
-          "en": "I will show you places Leonora frequented. Touch the map or the “Discover” button to join me."
-        }
-      ]
-    },
-    "cocina": {
-      "monsieur": [
+    
+    "cocina": [
         {
           "es": "Hola. Soy Monsieur. Pasaba mucho tiempo escuchando historias y oliendo comida deliciosa.",
           "en": "Hello. I am Monsieur. I spent a lot of time listening to stories and smelling delicious food."
@@ -137,10 +102,9 @@
           "es": "Puedes conseguir el recetario completo en la colección de libros de la Casa Estudio Leonora Carrington.",
           "en": "You can get the complete recipe book in the book collection of the Casa Estudio Leonora Carrington."
         }
-      ]
-    },
-    "biblioteca": {
-      "hija_minotauro": [
+      ],
+    
+    "biblioteca":  [
         {
           "es": "Soy la Hija del Minotauro y esta es la biblioteca de la familia Weisz-Carrington.",
           "en": "I am the Daughter of the Minotaur and this is the Weisz-Carrington family library."
@@ -172,8 +136,7 @@
           "es": "Como yo, también puedes ser parte del mundo de Leonora. Toca el caldero o el botón \"Descubrir\" y pruébate sus máscaras.",
           "en": "Like me, you can also be part of Leonora’s world. Touch the cauldron or the “Discover” button and try on her masks."
         }
-      ]
-    },
+      ],
     "errores": {
       "page404": {
         "yeti": {

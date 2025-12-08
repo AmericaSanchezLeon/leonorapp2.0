@@ -33,12 +33,13 @@ export default function BottomBar() {
         // Find the active room's color from roomData, default to a fallback color if not found
         const activeRoom = roomData.find(r => r.id === activeRoomId);
         const activeColor = activeRoom ? `var(--${activeRoom.color})` : 'inherit';
+        const buttonClassName = `bottom-bar__button ${isActive ? 'bottom-bar__button--active' : ''}`;
 
         return (
           <button
             key={index}
             onClick={() => handleClick(room)}
-            className={isActive ? 'active' : ''}
+            className={buttonClassName}
           >
             {getIconComponent(room.icon, { color: isActive ? activeColor : 'inherit' })}
           </button>
