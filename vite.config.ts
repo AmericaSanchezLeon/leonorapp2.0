@@ -12,7 +12,10 @@ import { mcpPlugin } from "@lovable.dev/mcp-js/stacks/tanstack/vite";
 export default defineConfig({
   tanstackStart: {
     server: { entry: "server" },
+    // Firebase Hosting is static: build a client-only SPA shell (dist/client/_shell.html).
+    spa: { enabled: process.env.FIREBASE_BUILD === "1" },
   },
+  nitro: process.env.FIREBASE_BUILD === "1" ? false : undefined,
   vite: {
     plugins: [mcpPlugin()],
   },
