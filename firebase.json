@@ -1,5 +1,6 @@
 {
   "hosting": {
+    "site": "leonorapp-uam",
     "public": "dist/client",
     "predeploy": [
       "npm run build:firebase"
