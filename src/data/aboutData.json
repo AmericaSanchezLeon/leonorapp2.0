@@ -12,34 +12,37 @@
   ],
   "Link2": [
     {
-      "title_es": "Sobre el proyecto",
-      "title_en": "About the project",
-      "descripcion_es": "Esta aplicación web es resultado de la investigación interdisciplinaria resultante del proyecto Alquimia, tecnología y vida cotidiana: museografía interactiva para la Casa Estudio Leonora Carrington de la Maestría en Diseño, Información y Comunicación de la Universidad Autónoma Metropolitana Unidad Cuajimalpa",
+      "title_es": "Las Tres Brujas (de MADIC)",
+      "title_en": "The Three Witches (of MADIC)",
+      "descripcion_es": "Las integrantes pertenecen a diferentes disciplinas y líneas de investigación en MADIC, por lo que es importante reconocer los saberes de cada una y las tecnologías que sí se pueden explorar en el tiempo y recursos disponibles. Las preguntas que ayudaron a recabar esta información son ¿Qué tecnologías usa? y ¿Qué conocimientos posee?",
       "descripcion_en": "This is the english description",
       "autoras": [
         {
           "autora": "Itzel Alejandra Jiménez Loranca",
-          "descripcion": "",
-          "imagen": "",
-          "correo": "",
-          "linkedin": "",
+          "rol": "Estrategias en Comunicación",
+          "descripcion": "Esta veracruzana, hija del río, es comunicadora y maestra en Diseño, Información y Comunicación; egresada de la Universidad Veracruzana y de la Universidad Autónoma Metropolitana Cuajimalpa. Ha recorrido senderos en periodismo, comunicación institucional y la sociedad civil: en todos ellos su brújula ha sido la de contar historias. Por eso, le entusiasmó descubrir los relatos de la vida y obra de Leonora Carrington para establecer en equipo la propuesta de museografía interactiva para la Casa Estudio de la artista.",
+          "imagen": "itzel",
+          "correo": "jimenezloranca@gmail.com",
+          "linkedin": "https://www.linkedin.com/in/itzel-jimenez-lrnc/",
           "github": ""
         },
         {
           "autora": "América Fabiola Sánchez León",
-          "descripcion": "",
-          "imagen1": "",
-          "correo1": "",
-          "linkedin1": "",
-          "github1": ""
+          "rol": "Sistemas para la Interacción",
+          "descripcion": "Diseñadora, maestra en Diseño, Información y Comunicación por la Universidad Autónoma Metropolitana Cuajimalpa… y encantadora de gatos. Por su curiosidad felina se hizo de varias monerías: ilustración digital, programación, diseño editorial, fabricación aditiva, animación, UI… Mantiene una relación de asombro con Leonora Carrington por la cual participó en equipo para elaborar la propuesta de museografía interactiva para la Casa Estudio de la artista.",
+          "imagen": "america",
+          "correo": "americasanchezleon@gmail.com",
+          "linkedin": "https://www.linkedin.com/in/americasanchezleon/",
+          "github": "http://github.com/AmericaSanchezLeon"
         },
         {
-          "autora": "Ollintzin Mary Carmen Rosas Juarez",
-          "descripcion": "",
-          "imagen1": "",
-          "correo1": "",
-          "linkedin1": "",
-          "github1": ""
+          "autora": "Ollintzin Mary Carmen Rosas Juárez",
+          "rol": "Sistemas para la Interacción",
+          "descripcion": "Como su nombre náhuatl lo vaticinó, la vida de esta ingeniera en Computación ha sido movimiento. Entre vaivenes, se convirtió en maestra en Diseño, Información y Comunicación por la Universidad Autónoma Metropolitana Cuajimalpa; y en políglota de lenguajes de programación; y en gestora de metodologías de proyectos, desarrolladora web, ilustradora, escritora y pintora. En la magia de Leonora Carrington halló un eje creativo para orbitar en equipo hacia una propuesta de museografia interactiva para la Casa Estudio de la artista.",
+          "imagen": "ollin",
+          "correo": "Ollintzinrj@gmail.com",
+          "linkedin": "https://www.linkedin.com/in/ollintzinrj",
+          "github": "https://github.com/ollintzinrj"
         }
       ]
     }

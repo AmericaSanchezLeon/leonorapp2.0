@@ -1,0 +1,146 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@font-face {
+  font-family: "Nomaden Demo";
+  src: url("./assets/fonts/NomadenDemo-Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Mestika";
+  src: url("./assets/fonts/Mestika.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Miscala Aesthetic";
+  src: url("./assets/fonts/MiscalaAesthetic.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Leonor App design system
+ * Inspired by Leonora Carrington — warm earthy palette, serif display, hand-crafted feel.
+ */
+
+@theme inline {
+  --font-display: "DM Serif Display", "DM Serif Text", Georgia, serif;
+  --font-serif: "DM Serif Text", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-h1: "Miscala Aesthetic", var(--font-display);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* Leonor brand colors */
+  --color-leonor-cream: var(--leonor-cream);
+  --color-leonor-amber: var(--leonor-amber);
+  --color-cocina: var(--cocina);
+  --color-comedor: var(--comedor);
+  --color-biblioteca: var(--biblioteca);
+  --color-about: var(--about);
+  --color-neutral-lighter: var(--neutral-lighter);
+  --color-neutral-dark: var(--neutral-dark);
+}
+
+:root {
+  --radius: 0.625rem;
+
+  /* Brand palette */
+  --leonor-cream: #faf9f7;
+  --leonor-paper: #ded9cc;
+  --leonor-amber: #a05903;
+  --cocina: #035f4f;
+  --comedor: #c4271b;
+  --biblioteca: #03667c;
+  --about: #a61b37;
+  --neutral-lighter: #faf9f7;
+  --neutral-dark: #343131;
+
+  --background: var(--neutral-lighter);
+  --header-bg: var(--neutral-lighter);
+  --foreground: #2e2a2a;
+  --card: #ffffff;
+  --card-foreground: #2e2a2a;
+  --primary: #a05903;
+  --primary-foreground: #faf9f7;
+  --secondary: #ded9cc;
+  --secondary-foreground: #2e2a2a;
+  --muted: #ece6d8;
+  --muted-foreground: #6b6258;
+  --accent: #ded9cc;
+  --accent-foreground: #2e2a2a;
+  --border: rgba(46, 42, 42, 0.12);
+  --ring: #a05903;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Unlayered on purpose: wins over the font-serif utility some h1s carry. */
+h1 {
+  font-family: var(--font-h1);
+}
+
+@keyframes room-gradient-move {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+}
