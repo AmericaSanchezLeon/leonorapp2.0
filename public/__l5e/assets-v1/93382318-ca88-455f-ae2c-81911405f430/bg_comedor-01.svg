@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" data-name="Capa 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 12.36 12.36">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Degradado_sin_nombre_15);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre_15" data-name="Degradado sin nombre 15" x1=".66" y1="8.5" x2="11.7" y2="2.92" gradientTransform="translate(0 11.89) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d83227"/>
+      <stop offset="1" stop-color="#d96e27"/>
+    </linearGradient>
+  </defs>
+  <circle class="cls-1" cx="6.18" cy="6.18" r="6.18"/>
+</svg>

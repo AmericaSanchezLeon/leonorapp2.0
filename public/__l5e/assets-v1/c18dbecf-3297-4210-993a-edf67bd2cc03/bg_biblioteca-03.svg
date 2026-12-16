@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Capa_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 97.27 97.25">
+  <!-- Generator: Adobe Illustrator 30.1.0, SVG Export Plug-In . SVG Version: 2.1.1 Build 136)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: url(#Degradado_sin_nombre);
+      }
+
+      .st1 {
+        fill: url(#Degradado_sin_nombre1);
+      }
+    </style>
+    <linearGradient id="Degradado_sin_nombre" data-name="Degradado sin nombre" x1="0" y1="48.62" x2="97.27" y2="48.62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e748e"/>
+      <stop offset="1" stop-color="#114d8b"/>
+    </linearGradient>
+    <linearGradient id="Degradado_sin_nombre1" data-name="Degradado sin nombre" x1="97.27" y1="49.73" x2="97.27" y2="49.73" xlink:href="#Degradado_sin_nombre"/>
+  </defs>
+  <path class="st0" d="M94.87,45.97l-22.42-10.26c-4.77-2.19-8.6-6.01-10.79-10.78L51.31,2.4c-.67-1.46-2.13-2.4-3.74-2.4h-.04c-1.62,0-3.08.97-3.73,2.46l-9.12,20.83c-2.21,5.04-6.2,9.04-11.24,11.26L2.46,43.79C.97,44.44.01,45.9,0,47.52s.93,3.09,2.4,3.77l22.53,10.35c4.77,2.19,8.6,6.02,10.78,10.79l10.26,22.42c.67,1.46,2.13,2.4,3.74,2.4h.03c1.62-.02,3.09-.98,3.74-2.46l9.24-20.98c2.22-5.04,6.22-9.03,11.26-11.24l20.83-9.12c1.47-.65,2.44-2.11,2.46-3.72.01-1.62-.93-3.09-2.4-3.76ZM83.08,49.6l-12.41,5.43c-6.94,3.04-12.44,8.53-15.49,15.46l-5.55,12.59-6.45-14.09c-3.01-6.56-8.27-11.84-14.83-14.85l-14.21-6.53,12.61-5.55c6.93-3.05,12.42-8.55,15.46-15.49l5.44-12.43,6.52,14.19c3.01,6.56,8.29,11.83,14.85,14.83l14.06,6.43h0Z"/>
+  <path class="st1" d="M97.27,49.71s0,.01,0,.02c0,0,0,.02,0,.02v-.04Z"/>
+</svg>
